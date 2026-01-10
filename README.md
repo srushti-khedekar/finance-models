@@ -8,4 +8,5 @@ Analysis of how supply-chain concentration in advanced chip manufacturing is res
 **Deliverable:** Slide deck (PDF)
 
 ### [Company Analysis - Bunzl](https://github.com/srushti-khedekar/finance-models/blob/61daff057204c4eaf70c249abd5437e3bd90654b/Bunzl%20-%20One%20Page%20Company%20Analysis.pdf)
-One-page company analysis of Bunzl plc, a leading international distribution business. Covers business model, competitive positioning, financial performance, key value drivers, and strategic risks. **Deliverable:** One Page Company Analysis (PDF)
+One-page company analysis of Bunzl plc, a leading international distribution business. Covers business model, competitive positioning, financial performance, key value drivers, and strategic risks.
+**Deliverable:** One Page Company Analysis (PDF)
