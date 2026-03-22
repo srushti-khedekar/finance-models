@@ -12,3 +12,12 @@ Analysis of how supply-chain concentration in advanced chip manufacturing is res
 One-page company analysis of Bunzl plc, a leading international distribution business. Covers business model, competitive positioning, financial performance, key value drivers, and strategic risks.
 
 **Deliverable:** One Page Company Analysis (PDF)
+
+---
+## Deal Flow Digest
+Weekly breakdown of M&A deals and what makes them work.
+
+### [Building Europe's Defence Platform: Tikehau Capital's Carve-Out of KEP Metal Solutions](https://thedealflowdigest.substack.com/p/building-europes-defence-platform)
+Sector analysis of European A&D investment and carve-out analysis of a Tier 2 A&D supplier backed by Tikehau Capital - covering investment thesis, industrial partnership, and platform build strategy
+### [Bridgepoint's Add-On Strategy at Prescient Healthcare](https://thedealflowdigest.substack.com/p/how-pe-firms-build-value)
+Buy-and-build analysis of Prescient's acquisition of Uptake Strategies
